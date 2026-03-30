@@ -1,0 +1,15 @@
+torch
+torchaudio
+transformers
+datasets
+evaluate
+jiwer
+accelerate
+librosa
+soundfile
+pandas
+numpy
+scikit-learn
+tqdm
+requests
+sentencepiece

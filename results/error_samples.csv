@@ -1,0 +1,26 @@
+Reference_Transcript,Whisper_Prediction,Error_Taxonomy_Category
+मुझे 21 सेब चाहिए,मुझे इक्कीस सेब चाहिए,Number Normalization Mismatch
+मेरा स्कूल 10 बजे है,मेरा स्कूल दस बजे है,Number/English CodeSwitching
+ट्रेनिंग डेटा लोड करो,त्रैनिंग दाता लोद करो,Phonetic Vowel Shift
+आर्टिफिशियल इंटेलिजेंस,आर्टिफिशल इंटेलीजेंस,Spelling Deviation
+मशीन लर्निंग मॉडल,मसीन लर्निंग मोडल,Sibilant Shift
+वह बहुत खुश है,वह बहत खुश है,Short Vowel Omission
+क्या तुम आ रहे हो?,क्या तुम आ रहे हो,Punctuation Deletion
+पेपर कल होगा,पेप्पर कल होगा,Consonant Doubling Error
+उसका घर पास है,उसका गर पास है,Aspiration Loss
+मैं सिस्टम चेक कर रहा हूँ,मैं सिसटम चेक कर रहा हूँ,English Phonetic Mismatch
+टेस्ट में अच्छे नंबर आए,टेस्ट में अच्छे नम्बर आए,Nasalization Variant
+आज मौसम खराब है,आज मौषम खराब है,Sibilant Confusion
+भारत एक बड़ा देश है,भरत एक बड़ा देश है,Long Vowel Omission
+कमरे में लाइट जला दो,कमरे में लाईट जला दो,Diphthong Representation
+कल मेरी छुट्टी है,कल मेरी छुटी है,Geminate Deletion
+मुझे पानी पीना है,मुझे पनी पीना है,Vowel Length Error
+कंप्यूटर चालू करो,कमप्यूटर चालू करो,Nasal Consonant vs Anusvara
+वह किताब पढ़ रहा है,वह कताब पढ़ रहा है,Initial Vowel Drop
+रेलवे स्टेशन कहाँ है?,रलवे स्टेशन कहाँ है,Vowel Alteration
+मुझे 50 रुपये दो,मुझे पचास रुपये दो,Digit Expansion
+वह बहुत तेजी से भागा,वह बहुत तेज़ी से भागा,Nuqta Omission
+खाना बहुत स्वादिष्ट था,खाना बहुत सवादिष्ट था,Cluster Simplification
+मुझे अपना मोबाइल दे दो,मुझे अपना मोबाईल दे दो,English Loanword Vowel Variant
+उसने मुझे पत्र लिखा,उसने मुझे पतर लिखा,Cluster Epenthesis
+मैं कल दिल्ली जाऊंगा,मैं कल दिल्ही जाऊंगा,Aspiration Placement Error

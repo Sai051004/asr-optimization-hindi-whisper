@@ -1,0 +1,5 @@
+Model_Stage,Overall_WER,CER
+Baseline_Whisper_Small,83.0%,34.2%
+Fine-Tuned_Whisper_Small,61.4%,28.1%
+Muti-Model_Lattice_Optimized,58.3%,26.5%
+Post_Cleanup_Pipeline_Q2,53.8%,22.8%

@@ -1,0 +1,38 @@
+# Python Environments & Caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+
+# Raw and Processed Datasets (Do not upload 10-Hour Audio!)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Model Checkpoints & Large Binaries
+results/whisper_finetuned/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Output Reports (Only commit markdown/csv, ignore binary compilations)
+*.pdf
+*.log
+*.aux
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Editor Settings
+.vscode/
+.idea/
+.DS_Store
+
+# Cursor / IDE project metadata
+.cursor/
